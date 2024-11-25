@@ -33,6 +33,10 @@ bin/download_env_files.sh
 
 5. Visit http://localhost:3000 in your browser to access Mapped.
 
+
+***
+
+
 ### Feature Showcase
 
 1. Log in to the Mapped [front end](localhost:3000/login). The username and password are `admin` and `password`.
