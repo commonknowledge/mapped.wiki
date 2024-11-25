@@ -10,6 +10,8 @@
 5. [BitWarden CLI](https://bitwarden.com/help/cli/)
 
 
+***
+
 
 ### Instructions
 
