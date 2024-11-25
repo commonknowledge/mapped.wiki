@@ -1,4 +1,4 @@
-## Developer Setup
+# Developer Setup
 
 ### Requirements
 1. Any device running MacOS: i.e. a MacBook Pro / MacBook Air / Mac Mini / Mac Studio / iMac. The setup instructions below may also work on Linux, but they aren't tested on that platform.
