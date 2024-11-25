@@ -1,5 +1,3 @@
-# Mapped ([mapped.tools](https://mapped.tools))
-
 ## Developer Setup
 
 ### Requirements
