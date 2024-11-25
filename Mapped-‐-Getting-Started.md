@@ -9,6 +9,8 @@
 4. [VSCode](https://code.visualstudio.com/) with the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension installed
 5. [BitWarden CLI](https://bitwarden.com/help/cli/)
 
+
+
 ### Instructions
 
 1. Open a terminal (either the MacOS terminal or a terminal window in VSCode) and run the following commands:
