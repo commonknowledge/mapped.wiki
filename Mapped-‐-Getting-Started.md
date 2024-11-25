@@ -1,6 +1,8 @@
 # Developer Setup
 
 ### Requirements
+‼️ You need to install ALL of the required software below before continuing!
+
 1. Any device running MacOS: i.e. a MacBook Pro / MacBook Air / Mac Mini / Mac Studio / iMac. The setup instructions below may also work on Linux, but they aren't tested on that platform.
 2. [Git](https://git-scm.com/downloads/mac)
 3. [Docker desktop](https://www.docker.com/products/docker-desktop/)
