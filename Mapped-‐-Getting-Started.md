@@ -50,6 +50,6 @@ bin/download_env_files.sh
 You can also log in to the [Django](http://127.0.0.1:8000/admin) and [Wagtail](http://127.0.0.1:8000/cms) admin systems. The
 username and password are `admin` and `password`.
 
-# Detailed documentation
+### Detailed documentation
 Wiki coming soon...
 In the meantime, you can find some more documentation and troubleshooting instructions [here](https://github.com/commonknowledge/mapped/blob/1bc44bbc3c5e69db96b2b673689065c2df3bec0a/CONTRIBUTING.md).
