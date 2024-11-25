@@ -22,7 +22,7 @@ bin/download_env_files.sh
 
 3. Wait for the Dev Containers to set up. This will take less than 10 minutes.
 
-4. In the "Run and Debug" section of the VSCode left-hand navigation, run the "Run Mapped!" configuration to start the Mapped
+4. In the "Run and Debug" section of the VSCode left-hand navigation, click the "Run Mapped!" configuration to start the Mapped
    application.
 
 5. Visit http://localhost:3000 in your browser to access Mapped.
