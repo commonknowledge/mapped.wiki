@@ -42,4 +42,4 @@ username and password are `admin` and `password`.
 
 # Detailed documentation
 Wiki coming soon...
-In the meantime, you can find some more documentation and troubleshooting instructions [here](./CONTRIBUTING.md).
+In the meantime, you can find some more documentation and troubleshooting instructions [here](https://github.com/commonknowledge/mapped/blob/1bc44bbc3c5e69db96b2b673689065c2df3bec0a/CONTRIBUTING.md).
