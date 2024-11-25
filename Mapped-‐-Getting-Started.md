@@ -17,7 +17,7 @@ bin/download_env_files.sh
 ```
 
 2. If you haven't already done so, open the project folder in VSCode (File menu -> Open folder). You will receive a notification like this:
-![alt text](docs/devcontainer_popup.png) Click "reopen in container". If that doesn't happen, press `Cmd+Shift+P` to open the command palette, and type "reopen in container" to find
+![alt text](https://github.com/commonknowledge/mapped/blob/1bc44bbc3c5e69db96b2b673689065c2df3bec0a/docs/devcontainer_popup.png) Click "reopen in container". If that doesn't happen, press `Cmd+Shift+P` to open the command palette, and type "reopen in container" to find
    the "Dev Containers: Reopen in Container" option.
 
 3. Wait for the Dev Containers to set up. This will take less than 10 minutes.
